@@ -1,6 +1,6 @@
 cask "runwayleft" do
-  version "1.14.2"
-  sha256 "43e1abccc99970ec867433a1cdb9d08380d97fbf298e103bb6d0f33f486bb4ce"
+  version "1.14.3"
+  sha256 "594f3177d95cdc5fbca88985358c79f6fab07c65ca4061161e7335339b72a568"
 
   url "https://github.com/pezzking/runwayleft/releases/download/v#{version}/RunwayLeft-#{version}.zip"
   name "RunwayLeft"
