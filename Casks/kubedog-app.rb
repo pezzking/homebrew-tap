@@ -1,9 +1,9 @@
 # Written by Kubedog's release script; changes made here by hand are lost with the next release.
 cask "kubedog-app" do
-  version "0.11.1"
-  sha256 "535eea27b5dba37123919c0d5b955c1a24966c88260c999ada4644deafa36791"
+  version "0.12.0"
+  sha256 "0a27fd7ef15061bebe90865e42a2c7f48f5b8c7115df680916749b260718b657"
 
-  url "https://github.com/pezzking/kubedog/releases/download/v0.11.1/kubedog-0.11.1-macos-arm64.dmg"
+  url "https://github.com/pezzking/kubedog/releases/download/v0.12.0/kubedog-0.12.0-macos-arm64.dmg"
   name "Kubedog"
   desc "Fast desktop app for Kubernetes clusters"
   homepage "https://github.com/pezzking/kubedog"
