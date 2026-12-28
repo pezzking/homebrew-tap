@@ -1,7 +1,7 @@
 # Written by Kubedog's release script; changes made here by hand are lost with the next release.
 cask "kubedog-app" do
-  version "0.24.2"
-  sha256 "f73b93eb6db6ad51953e73925fa6475d4218e3b982536fc1f274cf9acd8c43e9"
+  version "0.25.0"
+  sha256 "01f7e28724c53192a37882776415aa7e244190e456e19810f70b9d59e6fed3a6"
 
   url "https://github.com/pezzking/kubedog/releases/download/v#{version}/kubedog-#{version}-macos-arm64.dmg"
   name "Kubedog"
