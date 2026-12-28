@@ -7,19 +7,19 @@ class Kubedog < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/pezzking/kubedog/releases/download/v0.25.0/kubedog-0.25.0-macos-arm64.tar.gz"
-      sha256 "cda03ed5fa931d59c2a6d78e19091a802ce0ba3e77eff5c1307fc920e26f4d4f"
+      url "https://github.com/pezzking/kubedog/releases/download/v0.25.1/kubedog-0.25.1-macos-arm64.tar.gz"
+      sha256 "96fcc88aa601514401e541e2bb8a042496f719a1767b429efefee41c47f6a1df"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/pezzking/kubedog/releases/download/v0.25.0/kubedog-0.25.0-linux-amd64.tar.gz"
-      sha256 "e0df21f67d8b010fa433c7c722e3b43ce5e03557f9627c1772b355ca132f08be"
+      url "https://github.com/pezzking/kubedog/releases/download/v0.25.1/kubedog-0.25.1-linux-amd64.tar.gz"
+      sha256 "c892f74d5b166abc5748adbced99f96cb51ede92cb8db868ffe2cacefcd69c27"
     end
     on_arm do
-      url "https://github.com/pezzking/kubedog/releases/download/v0.25.0/kubedog-0.25.0-linux-arm64.tar.gz"
-      sha256 "4eefd04771279964567f50c37f949f289fbed6a3dff24e4341694fa41b97ee8b"
+      url "https://github.com/pezzking/kubedog/releases/download/v0.25.1/kubedog-0.25.1-linux-arm64.tar.gz"
+      sha256 "d86b000948efb0e2f89e1cd4409faa1a6d2e6ce4d734d92c8ee58e3e40ef5713"
     end
   end
 
