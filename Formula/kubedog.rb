@@ -7,19 +7,19 @@ class Kubedog < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/EagletLabs/kubedog/releases/download/v0.30.0/kubedog-0.30.0-macos-arm64.tar.gz"
-      sha256 "553fc1f70072eb2ccf9719304a0f68bb635295f5b6a96080dc439f620561449e"
+      url "https://github.com/EagletLabs/kubedog/releases/download/v0.31.0/kubedog-0.31.0-macos-arm64.tar.gz"
+      sha256 "2568c7b20ff5758a7304f97ee1d8b6056f8ca5fe04aac1bca033d7b6978cfcd6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/EagletLabs/kubedog/releases/download/v0.30.0/kubedog-0.30.0-linux-amd64.tar.gz"
-      sha256 "614d116ffe3f29c00ebb6ea557b8d11677d64de9b95bc3bf6c1e8581cc14ee48"
+      url "https://github.com/EagletLabs/kubedog/releases/download/v0.31.0/kubedog-0.31.0-linux-amd64.tar.gz"
+      sha256 "95b49c052df7d3bd4770d9bda5235252cdf373002c15d759c908f475b42cdcc2"
     end
     on_arm do
-      url "https://github.com/EagletLabs/kubedog/releases/download/v0.30.0/kubedog-0.30.0-linux-arm64.tar.gz"
-      sha256 "0d7ad648fb14ae6b8af61412cfd220cb7562867985bf972fea206bbf3c2c9d36"
+      url "https://github.com/EagletLabs/kubedog/releases/download/v0.31.0/kubedog-0.31.0-linux-arm64.tar.gz"
+      sha256 "e1df9f8f1844cf61a34fb4e623b23e7c5a67f94168006051a9ae4ff754579e08"
     end
   end
 
